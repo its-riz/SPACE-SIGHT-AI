@@ -1,0 +1,12 @@
+PROJECT_NAME = "SPACE SIGHT AI"
+
+STUDY_REGION = "Chandigarh, India"
+
+START_YEAR = 2015
+END_YEAR = 2025
+
+FEATURES = [
+    "NDVI",
+    "NDBI",
+    "LST"
+]

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+space_sight_env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Raw satellite imagery
+data/raw/SPACE_SIGHT_AI_Landsat/
+
+# Python environments
+space_sight_env/
+.venv/
+venv/
+
+# Editor settings
+.vscode/
