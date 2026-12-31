@@ -32,3 +32,9 @@ venv/
 
 # Editor settings
 .vscode/
+
+# Large machine-learning model files
+models/
+
+# Raw seasonal satellite imagery
+data/raw/seasonal_satellite/

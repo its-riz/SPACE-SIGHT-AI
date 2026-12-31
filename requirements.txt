@@ -1,0 +1,28 @@
+
+# SPACE SIGHT AI - Python Dependencies
+
+# Dashboard
+streamlit==1.69.0
+plotly==7.3.0
+
+# Data processing
+pandas==3.1.2
+numpy==2.6.0
+
+# Geospatial processing
+rasterio==1.5.2
+geopandas==1.2.1
+shapely==2.2.0
+pyproj==3.8.0
+
+# Machine Learning
+scikit-learn==1.10.0
+joblib==1.6.0
+scipy==1.18.1
+
+# Data visualisation
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Satellite data access
+earthengine-api==1.7.57
